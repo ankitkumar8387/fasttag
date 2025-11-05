@@ -1,0 +1,23 @@
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f7fa;
+  color: #333;
+}
+
+h1, h2, h3 {
+  color: #003366;
+}
+
+input, select {
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+}
+
+button:hover {
+  opacity: 0.9;
+}
